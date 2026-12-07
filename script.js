@@ -15,14 +15,14 @@ const CONFIG = {
       paragraphs: [
         "Happy birthday!! 🤓🫶🔥",
         "Bro ko 14th barsa ko subakamana 🫡 cant believe its been a year since we've been friends haina stop stealing my kills in mlbb.",
-        "Idk why u were scared of me when u met me first. When I think of December I get reminded of you."
+        "Idk why u were scared of me when u met me first. When I think of December I get reminded of you. From doing your wholeass project 12 baje samma and staying up til 1 baje doing kam chor activitoies in tiktok"
       ]
     },
     {
-      title: "A little appreciation 🫶",
+      title: "Abuabdullah",
       paragraphs: [
         "Im writing ts cuz ye im writing this cuz u matter hoina shibal 😭 yes thank you for even making me think online friendships exist bhanera 🫶😅",
-        "I am very glad and thankful I got introduced to you by shirlyn. im very thankful to her too.",
+        "I am very glad and thankful I got introduced to you by shirlyn. im very thankful to her too. Late night calls spotify ma geet sundai🤓 ani im veryyy thankful for you to introducing me to kdrama haru and fuck you for reccomending k traumas🥀😅",
         "I still rember the first time when we hopped on call I was deadass muted cuz I was shy 😅😼",
         "Thank you for being there when shit happened. I wont be specific tara some stuff tira we deadass had a lot of eras sangai writing a literal novel making a song forming a band 😅🤓🤓."
       ]
