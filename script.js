@@ -5,7 +5,7 @@
 const CONFIG = {
   name: "Shreena",
   from: "Sainihang",
-  wishReceiverEmail: "YOUR_EMAIL@example.com",
+  wishReceiverEmail: "sainihanglimbu4@gmail.com",
   birthdayMonth: 11,
   birthdayDay: 18,
 
