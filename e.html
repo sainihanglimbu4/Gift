@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bro Ko Sano Birthday Surprise ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="floaters" aria-hidden="true"></div>
+
+  <!-- HOME -->
+  <main id="homeScreen" class="screen active home-screen">
+    <div class="top-ribbon">♡ A LITTLE SOMETHING FOR YOU ♡</div>
+    <div class="corner-bow bow-left">🎀</div>
+    <div class="corner-bow bow-right">🎀</div>
+
+    <section class="home-hero">
+      <i class="px-heart" aria-hidden="true"></i>
+      <p class="eyebrow">Special day</p>
+      <h1>Happy Birthday<span>!</span></h1>
+      <p class="subtitle">GIFTTT🤓🫶</p>
+    </section>
+
+    <div class="pixel-decorations" aria-hidden="true">
+      <span>♡</span><span>✦</span><span>🎀</span><span>♡</span><span>✧</span><span>♡</span><span>✦</span>
+    </div>
+
+    <figure class="birthday-photo">
+      <div class="photo-tape">♡</div>
+      <!-- your own stickers: drop images into photos/ as sticker1.png and sticker2.png -->
+      <img class="sticker s1" src="photos/sticker1.png" alt="" onerror="this.remove()">
+      <img class="sticker s2" src="photos/sticker2.png" alt="" onerror="this.remove()">
+      <div class="birthday-photo-frame">
+        <img src="Screenshot 2026-03-31 194640.png" alt="A special photo">
+      </div>
+      <figcaption>Happy birthday Shreena</figcaption>
+    </figure>
+
+    <section class="countdown-card">
+      <p class="countdown-title">Time till your next birthday!</p>
+      <div class="countdown">
+        <div><strong id="countDays">00</strong><span>days</span></div><i></i>
+        <div><strong id="countHours">00</strong><span>hours</span></div><i></i>
+        <div><strong id="countMinutes">00</strong><span>minutes</span></div><i></i>
+        <div><strong id="countSeconds">00</strong><span>seconds</span></div>
+      </div>
+      <p id="countdownNote" class="countdown-note">December 18 ♡</p>
+    </section>
+
+    <div class="pixel-cake-home" aria-hidden="true">
+      <div class="cake-candles"><span>♨</span><span>♨</span><span>♨</span></div>
+      <div class="cake-top"></div>
+      <div class="cake-body"><span>♥</span><span>♥</span><span>♥</span></div>
+      <div class="cake-plate"></div>
+    </div>
+
+    <div class="kitty-row" aria-hidden="true"><i class="kitty-slot"></i><i class="kitty-slot flip"></i><i class="kitty-slot"></i></div>
+
+    <section class="choice-area">
+      <p class="choice-heading">YOUR LITTLE SURPRISES</p>
+      <div class="choice-grid">
+        <button class="choice-card" id="openCake">
+          <span class="choice-icon cake-icon">🎂</span>
+          <span class="choice-name">Your Birthday Cake!😼🫡</span>
+          <span class="choice-description">light the candles & make a wish</span>
+          <span class="choice-arrow">↓</span>
+        </button>
+        <button class="choice-card" id="openLetter">
+          <span class="choice-icon letter-icon">💌</span>
+          <span class="choice-name">A Little Letter</span>
+          <span class="choice-description">Shakespeare le lekheko</span>
+          <span class="choice-arrow">↓</span>
+        </button>
+      </div>
+    </section>
+
+    <footer>Made w github uncle and my goatedness and our aeao</footer>
+  </main>
+
+  <!-- CAKE -->
+  <main id="cakeScreen" class="screen cake-screen">
+    <button class="back-button" id="cakeBack">← back home</button>
+    <p class="eyebrow">MAKE A LITTLE WISH</p>
+    <h1 class="page-title">A cake for you! ♡</h1>
+    <p class="page-subtitle" id="cakeInstruction">Tap the cake to light your candles!</p>
+
+    <button class="cake-control" id="candleControl" aria-label="Light or blow out the candles">
+      <div id="cakePageArt" class="big-pixel-cake">
+        <div class="big-candles">
+          <span class="candle"><i></i></span><span class="candle"><i></i></span><span class="candle"><i></i></span>
+        </div>
+        <div class="big-frosting"></div>
+        <div class="big-cake-body"><span>♥</span><span>♥</span><span>♥</span></div>
+        <div class="big-plate"></div>
+      </div>
+    </button>
+    <p class="tap-label" id="cakeTapLabel">✦ tap the cake ✦</p>
+    <div class="kitty-row" aria-hidden="true"><i class="kitty-slot"></i><i class="kitty-slot flip"></i></div>
+
+    <section class="wish-panel" id="wishPanel" hidden>
+      <h2>Make a wish! ♡</h2>
+      <p>Write down your birthday wish below.</p>
+      <form id="wishForm">
+        <textarea id="wishInput" placeholder="My birthday wish is..." required></textarea>
+        <button class="blue-button" type="submit" id="wishSubmit">Send my wish ♡</button>
+        <p id="wishStatus" class="wish-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- LETTER -->
+  <main id="letterScreen" class="screen letter-screen">
+    <button class="back-button" id="letterBack">← back home</button>
+    <p class="eyebrow">A LITTLE NOTE FOR YOU</p>
+    <h1 class="page-title">Shakespeare's making</h1>
+    <p class="page-subtitle">take your time reading it</p>
+
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the envelope">
+      <div class="env-back"></div>
+      <div class="env-paper">♡</div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <span class="env-seal">♡</span>
+    </div>
+    <p class="tap-label" id="envHint">✦ tap the envelope ✦</p>
+
+    <section class="letter-panel" id="letter" hidden>
+      <div class="letter-cover">
+        <i class="kitty-slot" aria-hidden="true"></i>
+        <p class="letter-stamp">♡</p>
+        <p class="letter-small">TO SHREENAA</p>
+        <h2>Haha</h2>
+        <p class="letter-hand">written with nonchalance and goated energy</p>
+      </div>
+      <div id="letterSections"></div>
+      <button class="paper-button" id="foldButton">Unfold the next part →</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
